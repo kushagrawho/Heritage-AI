@@ -40,7 +40,18 @@ The result is a restored image generated through an encoder-decoder architecture
 - **Attention Mechanisms:** Uses self-attention and attention gates to improve feature learning and reconstruction.
 - **Pixel Preservation:** Retains original undamaged pixels while replacing damaged regions with model predictions.
 - **Web Deployment:** Accessible through a Flask application deployed on Render.
+  
+## 🖥️ Application Screenshots
 
+### 1. Home Page
+
+![Heritage AI Home Page](screenshots/home-page.png)
+
+### 2. Image Restoration Results
+
+The application displays the original, damaged, and AI-restored images.
+
+![Image Restoration Results](screenshots/restoration-results.png)
 ---
 
 ## 🧠 Deep Learning Architecture
