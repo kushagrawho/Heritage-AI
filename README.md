@@ -41,6 +41,11 @@ The result is a restored image generated through an encoder-decoder architecture
 - **Pixel Preservation:** Retains original undamaged pixels while replacing damaged regions with model predictions.
 - **Web Deployment:** Accessible through a Flask application deployed on Render.
   
+## Architecture
+
+The diagram below illustrates how data and requests flow through the project components:
+
+![Project Architecture Diagram](./screenshots/architecture.png)
 ## 🖥️ Application Screenshots
 
 ### 1. Home Page
